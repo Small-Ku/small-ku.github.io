@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en" data-route-kind="other" data-locale="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="description" content="The requested page does not exist."><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" data-theme-color-light="#ffffff" data-theme-color-dark="#171717"><meta name="robots" content="noindex, nofollow"><link rel="alternate" hreflang="en" href="https://kwoo.de/404/"><link rel="alternate" hreflang="x-default" href="https://kwoo.de/404/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Chun Hei Ku writing" href="https://kwoo.de/rss.xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Chun Hei Ku"><meta property="og:locale" content="en_US"><meta property="og:title" content="Page not found — Chun Hei Ku"><meta property="og:description" content="The requested page does not exist."><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Page not found — Chun Hei Ku"><meta name="twitter:description" content="The requested page does not exist."><title>Page not found — Chun Hei Ku</title><script>
+      document.documentElement.dataset.editorialJs = 'true';
+      (() => {
+        let value = null;
+        try { value = localStorage.getItem('personal-site-theme'); } catch { /* storage may be blocked */ }
+        const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = value === 'light' || value === 'dark' ? value : (dark ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        const themeMeta = document.querySelector('meta[name="theme-color"]');
+        const themeColor = themeMeta?.getAttribute(`data-theme-color-${theme}`);
+        if (themeMeta && themeColor) themeMeta.setAttribute('content', themeColor);
+
+        const syncDeviceHairline = () => {
+          const dpr = window.devicePixelRatio || 1;
+          document.documentElement.style.setProperty('--ft-device-hairline', `${Math.max(1, Math.ceil(dpr)) / dpr}px`);
+          return dpr;
+        };
+        let hairlineDpr = syncDeviceHairline();
+        let resolutionQuery = window.matchMedia(`(resolution: ${hairlineDpr}dppx)`);
+        const handleResolutionChange = () => {
+          resolutionQuery.removeEventListener('change', handleResolutionChange);
+          hairlineDpr = syncDeviceHairline();
+          resolutionQuery = window.matchMedia(`(resolution: ${hairlineDpr}dppx)`);
+          resolutionQuery.addEventListener('change', handleResolutionChange);
+        };
+        resolutionQuery.addEventListener('change', handleResolutionChange);
+        window.addEventListener('resize', () => {
+          const nextDpr = window.devicePixelRatio || 1;
+          if (nextDpr !== hairlineDpr) handleResolutionChange();
+        }, { passive: true });
+      })();
+    </script><link rel="stylesheet" href="/_astro/SiteLayout.BfyF5Olu.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a><div class="ck" aria-live="polite" aria-atomic="true" data-route-announcer></div><div class="site-shell"><header class="site-header" data-vt-site-header><div class="page ch"><a class="q" href="/"><span>Chun Hei Ku</span></a><div class="af"><nav class="site-nav" aria-label="Primary"><a href="/timeline/">Timeline</a></nav><div class="Q" role="group" aria-label="Site preferences"><button class="r" type="button" popovertarget="language-popover" aria-controls="language-popover" aria-label="Language: English"><svg class="g" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="language"><circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.45 3.3 5.45 3.3 9S14.2 18.55 12 21M12 3C9.8 5.45 8.7 8.45 8.7 12S9.8 18.55 12 21"></path></svg></button><div id="language-popover" class="site-menu" popover role="group" aria-label="Language"><ul class="cj"><li><span class="D bz" aria-current="true"><span>English</span><span class="ag" aria-hidden="true">✓</span></span></li></ul></div><button class="r" type="button" popovertarget="theme-popover" aria-controls="theme-popover" aria-label="Appearance" data-theme-trigger data-theme-control-label="Appearance" data-theme-light-label="Light" data-theme-dark-label="Dark"><svg class="g" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="appearance"><circle cx="12" cy="12" r="9"></circle><path class="by" d="M12 3a9 9 0 0 0 0 18V3Z"></path></svg></button><div id="theme-popover" class="site-menu" popover><fieldset class="ci"><legend class="ck">Appearance</legend><label class="D k"><input type="radio" name="site-theme" value="light" data-theme-option><span>Light</span><span class="ag" aria-hidden="true">✓</span></label><label class="D k"><input type="radio" name="site-theme" value="dark" data-theme-option><span>Dark</span><span class="ag" aria-hidden="true">✓</span></label></fieldset></div></div></div></div></header><main id="main-content" tabindex="-1"><section class="X page" aria-labelledby="error-title"><p class="eyebrow">404 / Not found</p><h1 id="error-title">This page is not here.</h1><p>The address may have moved, or the page may never have existed.</p><div class="bm"><a class="button K" href="/">Home</a><a class="button J" href="/timeline/">Timeline</a></div></section></main><footer class="site-footer"><div class="page cg"><span>Personal work and writing of KU Chun Hei, @Small-Ku.</span><span class="site-footer__links"><a class="s" href="/timeline/">Timeline</a><span aria-hidden="true"> · </span><a class="s" href="/rss.xml" data-no-soft-nav>RSS</a></span></div></footer></div><script type="module" src="/_astro/SiteLayout.astro_astro_type_script_index_0_lang.CRYoi2DK.js"></script></body></html>
